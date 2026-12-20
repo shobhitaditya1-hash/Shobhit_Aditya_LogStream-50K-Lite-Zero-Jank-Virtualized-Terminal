@@ -6,8 +6,6 @@ Built with vanilla HTML, CSS and JavaScript. No frameworks, no build step.
 
 ## Live Demo
 
-**[Open the live demo](https://YOUR-USERNAME.github.io/log-inspector/)**
-
 ![Log Inspector live demo](./log_live_demo.png)
 
 ## Vercel Link
