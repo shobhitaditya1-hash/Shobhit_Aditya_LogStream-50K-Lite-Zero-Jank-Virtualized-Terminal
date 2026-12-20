@@ -8,7 +8,7 @@ Built with vanilla HTML, CSS and JavaScript. No frameworks, no build step.
 
 **[Open the live demo](https://YOUR-USERNAME.github.io/log-inspector/)**
 
-![Log Inspector live demo](./screenshots/log_live_demo.png)
+![Log Inspector live demo](./log_live_demo.png)
 
 ## Vercel Link
 https://shobhitadityalogstream-50k-lite-zer.vercel.app/
